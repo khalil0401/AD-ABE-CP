@@ -1,0 +1,1 @@
+"""AD Integration module initialization"""

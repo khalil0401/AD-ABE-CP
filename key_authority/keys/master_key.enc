@@ -1,0 +1,11 @@
+{
+  "master_key": {
+    "type": "simple_abe_master",
+    "version": "1.0",
+    "master_secret": "h4vAbiuW9qV/+9d716cGEW4yXHHci4y2PgNv2YHsCo4=",
+    "salt": "Ov40BHpLULwinFCEzk38VA==",
+    "iterations": 100000
+  },
+  "version": 1,
+  "created": "2026-02-16T22:35:52.144844"
+}
